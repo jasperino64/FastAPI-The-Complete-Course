@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "/home/jasper/workspace/udemy/fastapi-the-complete-course/fastapienv/bin/python",
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.diagnosticMode": "workspace",
+  "python.languageServer": "Default",
+  "files.associations": {
+    "*.py": "python"
+  }
+}

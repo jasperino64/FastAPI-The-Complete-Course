@@ -1,0 +1,28 @@
+[project]
+name = "fastapi-the-complete-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Jasper Chen", email = "jasperschen@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "alembic>=1.20.1",
+    "bcrypt==4.0.1",
+    "fastapi[standard]>=0.163.1",
+    "passlib>=1.9.5",
+    "psycopg>=3.3.9",
+    "psycopg-binary>=3.3.9",
+    "pymysql>=1.2.4",
+    "python-jose[cryptography]>=3.5.0",
+    "python-multipart>=0.0.33",
+    "sqlalchemy>=2.1.8",
+]
+
+[project.scripts]
+fastapi-the-complete-course = "fastapi_the_complete_course:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
